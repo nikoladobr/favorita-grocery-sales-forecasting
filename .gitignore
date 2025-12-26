@@ -1,0 +1,18 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Kaggle data
+train.csv
+test.csv
+transactions.csv
+items.csv
+stores.csv
+oil.csv
+holidays_events.csv
+sample_submission.csv
+# OS
+.DS_Store
